@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyP4YoQ0oyoXIy/r+ONykCmQ",
+      "authorship_tag": "ABX9TyMxgJkFo7kQN77NDT8iV7Yt",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -177,6 +177,33 @@
           "name": "stdout",
           "text": [
             "Result: Pass\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "subjects = [\"Python\", \"AI Foundations\", \"Version Control\"]\n",
+        "for subject in subjects:\n",
+        " print(f\"Subject: {subject}\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Fd0wWG_YDkXv",
+        "outputId": "86f9f49f-eca0-4b08-dbe1-6944cdc5b4a0"
+      },
+      "execution_count": 10,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Subject: Python\n",
+            "Subject: AI Foundations\n",
+            "Subject: Version Control\n"
           ]
         }
       ]
