@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyMHT+x5momov7C2Fg0QhVUl",
+      "authorship_tag": "ABX9TyMqoUULibpZdwvO7gX3JpLq",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -92,16 +92,40 @@
         "colab": {
           "base_uri": "https://localhost:8080/"
         },
-        "id": "fcW66itBCROc",
-        "outputId": "f22b0a4d-3333-44fa-a87c-e35c481e6704"
+        "id": "f6jcNZmbCpJW",
+        "outputId": "82152ecc-62ea-4861-82e7-e3f04a011d83"
       },
-      "execution_count": 5,
+      "execution_count": 6,
       "outputs": [
         {
           "output_type": "stream",
           "name": "stdout",
           "text": [
             "My age is 20, type: <class 'int'>\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "cgpa = 8.5\n",
+        "print(f\"My CGPA is {cgpa}, type: {type(cgpa)}\")\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "M3i2a_S1C94d",
+        "outputId": "e49d10f1-69d1-4b96-98da-6de96d5269cc"
+      },
+      "execution_count": 7,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "My CGPA is 8.5, type: <class 'float'>\n"
           ]
         }
       ]
