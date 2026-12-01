@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyPfODJzaPXKiW4I8uUKocQM",
+      "authorship_tag": "ABX9TyMHT+x5momov7C2Fg0QhVUl",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -78,6 +78,30 @@
           "name": "stdout",
           "text": [
             "Hello, Your Name! This is version 2 of my notebook.\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "age = 20\n",
+        "print(f\"My age is {age}, type: {type(age)}\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "fcW66itBCROc",
+        "outputId": "f22b0a4d-3333-44fa-a87c-e35c481e6704"
+      },
+      "execution_count": 5,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "My age is 20, type: <class 'int'>\n"
           ]
         }
       ]
