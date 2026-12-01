@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyMqoUULibpZdwvO7gX3JpLq",
+      "authorship_tag": "ABX9TyP4YoQ0oyoXIy/r+ONykCmQ",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -126,6 +126,57 @@
           "name": "stdout",
           "text": [
             "My CGPA is 8.5, type: <class 'float'>\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "marks1 = 85\n",
+        "marks2 = 90\n",
+        "total = marks1 + marks2\n",
+        "average = total / 2\n",
+        "print(f\"Total: {total}, Average: {average}\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "SGKUh5kMDOgJ",
+        "outputId": "783a7045-744d-4574-c3ad-fc3b3794f512"
+      },
+      "execution_count": 8,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Total: 175, Average: 87.5\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "is_pass = average >= 40\n",
+        "print(f\"Result: {'Pass' if is_pass else 'Fail'}\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "HLeV6GG4DXAM",
+        "outputId": "31f57219-a7b5-4c94-c37d-0767738cb8fe"
+      },
+      "execution_count": 9,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Result: Pass\n"
           ]
         }
       ]
